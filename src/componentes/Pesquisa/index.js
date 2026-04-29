@@ -55,7 +55,7 @@ function Pesquisa() {
             {livrosPesquisados.map(livro => (
                 <Resultado>
                     <p>{livro.nome}</p>
-                    <img src={livro.src} />000000
+                    <img src={livro.src} />
                 </Resultado>
             ))
 
@@ -65,4 +65,4 @@ function Pesquisa() {
     )
 }
 
-export default Pesquisa
+export default Pesquisa;
