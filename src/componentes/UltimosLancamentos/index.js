@@ -30,7 +30,7 @@ function UltimosLancamentos() {
             <NovosLivrosContainer>
                 {livros.map(livro => (
                     <img src={livro.src} />
-                ))}
+                ))} 
             </NovosLivrosContainer>
             <CardRecomenda
                 titulo="Talvez você se interesse por..."
